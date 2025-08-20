@@ -1,0 +1,15 @@
+com\financetracker\model\Transaction.class
+com\financetracker\controller\AccountController.class
+com\financetracker\dto\RegisterRequest.class
+com\financetracker\dto\TransactionRequest.class
+com\financetracker\repository\TransactionRepository.class
+com\financetracker\controller\TransactionController.class
+com\financetracker\controller\AuthController.class
+com\financetracker\model\User.class
+com\financetracker\service\FinanceService.class
+com\financetracker\model\Account.class
+com\financetracker\controller\ReportController.class
+com\financetracker\repository\UserRepository.class
+com\financetracker\dto\LoginRequest.class
+com\financetracker\repository\AccountRepository.class
+com\financetracker\FinanceTrackerApp.class
