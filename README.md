@@ -1,4 +1,18 @@
 # Personal Finance Tracker
+Personal Finance Tracker
+
+A cloud-native Personal Finance Tracker application to help users monitor and manage their expenses, investments, and savings. The application is designed for enterprise users and is secure, scalable, and ready for cloud deployment.
+
+🚀 Features
+User Authentication (Signup/Login)
+Manage Accounts (Bank, Wallet, etc.)
+Add, Edit, Delete Transactions
+Expense & Income Categorization
+Monthly & Yearly Reports
+Dashboard with Charts & Analytics
+Secure REST APIs with Spring Boot
+React-based frontend with modern UI
+Database integration with MySQL
 
 Java Spring Boot + React fullstack app with MySQL (core data) and MongoDB (logs).
 
